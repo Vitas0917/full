@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EconoMatrix</title>
+
+<link rel="stylesheet" href="index.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- 🌈 ANIMATED BACKGROUND -->
+<div class="animated-bg"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">EconoMatrix</div>
+  <div class="tagline">
+    Понимать прошлое. Прогнозировать будущее. Управлять настоящим.
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+  <h1>
+    Экономика — это не только цифры.<br>
+    Это ваши возможности.
+  </h1>
+
+  <p>
+    Мы дешифруем сложные рыночные сигналы в понятные стратегии.
+    Узнайте, как глобальные тренды влияют на ваш кошелек прямо сейчас.
+  </p>
+
+  <div class="buttons">
+    <button class="primary">Читать аналитику</button>
+    <button class="secondary">Начать обучение</button>
+  </div>
+
+</section>
+
+<!-- TRENDS -->
+<section class="trends">
+
+  <h2>Главные тренды 2026</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>💳 Цифровые валюты</h3>
+      <p>Государственные цифровые деньги меняют банковскую систему.</p>
+      <span class="up">+12.4%</span>
+    </div>
+
+    <div class="card">
+      <h3>🌱 ESG экономика</h3>
+      <p>Экология и устойчивое развитие становятся ключевыми.</p>
+      <span class="up">+8.9%</span>
+    </div>
+
+    <div class="card">
+      <h3>🚚 Логистика</h3>
+      <p>Новые торговые маршруты меняют мировой рынок.</p>
+      <span class="up">+6.1%</span>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ANALYTICS -->
+<section class="analytics">
+
+  <h2>Аналитический взгляд</h2>
+
+  <p class="big-text">
+    Почему инфляция — это не всегда плохо?
+  </p>
+
+  <p class="text">
+    Умеренная инфляция стимулирует экономику. Она заставляет бизнес развиваться,
+    а инвестиции — работать активнее.
+  </p>
+
+  <blockquote>
+    "Инвестиции в знания платят лучшие дивиденды." — Бенджамин Франклин.
+  </blockquote>
+
+</section>
+
+<!-- TOOLS -->
+<section class="tools">
+
+  <h2>Экономика для жизни</h2>
+
+  <div class="tools-grid">
+
+    <div class="tool">
+      <h3>📊 Калькулятор инфляции</h3>
+
+      <input id="money" type="number" placeholder="Сумма">
+      <input id="inflation" type="number" placeholder="Инфляция %">
+
+      <button onclick="calc()">Рассчитать</button>
+
+      <p id="result"></p>
+    </div>
+
+    <div class="tool">
+      <h3>☕ Индекс жизни</h3>
+      <p>Москва: $5.2</p>
+      <p>Берлин: $6.8</p>
+      <p>Нью-Йорк: $9.1</p>
+    </div>
+
+    <div class="tool">
+      <h3>🌍 Рынки</h3>
+      <p>NASDAQ: +1.8%</p>
+      <p>BTC: +3.4%</p>
+      <p>EUR: -0.6%</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <h2>Подписка на дайджест</h2>
+
+  <p>Никакого спама. Только аналитика.</p>
+
+  <div class="subscribe">
+    <input type="email" placeholder="Ваш e-mail">
+    <button>Подписаться</button>
+  </div>
+
+</footer>
+
+<script>
+function calc(){
+  let money = document.getElementById("money").value;
+  let inflation = document.getElementById("inflation").value;
+
+  let result = money - (money * inflation / 100);
+
+  document.getElementById("result").innerText =
+  "Реальная покупательная способность: " + result.toFixed(2);
+}
+</script>
+
+</body>
+</html>
